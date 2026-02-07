@@ -1,0 +1,14 @@
+{
+  "name": "com.rayofideas.localcouponer",
+  "version": "0.1.0",
+  "displayName": "Local Couponer",
+  "description": "Handle basic serverless coupon code creation with public and private keys for validation",
+  "unity": "6000.3",
+  "unityRelease": "2f2",
+  "keywords": ["coupon", "validation", "offline"],
+  "author": {
+    "name": "Ray of Ideas",
+    "url": "https://github.com/RayOfIdeas",
+    "email": "rayofideas@protonmail.com"
+  }
+}
